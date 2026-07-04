@@ -1,0 +1,7 @@
+Topic: Containerization
+Document Name: Containerization
+Section 4: Solution
+
+1. Containerization packages an application and its dependencies into a single isolated unit (container), ensuring it runs consistently across any computing environment from a developer's laptop to production.
+2. Technologies include Docker (highly popular and user-friendly but resource-heavy), Podman (daemonless and rootless for better security but has a smaller ecosystem), and LXC (system-level containers with high performance but less portability).
+3. It is highly beneficial in microservices architectures, CI/CD pipelines, and cloud deployments, where it enables rapid scaling, easy rollback, and eliminates the "it works on my machine" problem.

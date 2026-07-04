@@ -1,0 +1,8 @@
+# IDE configurations
+.idea/
+.vscode/
+
+# System or temporary files
+Thumbs.db
+Desktop.ini
+*.log
